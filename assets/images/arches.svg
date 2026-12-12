@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" role="img" aria-label="Illustration of Islamic architecture: a row of pointed arches with geometric tilework and a courtyard fountain at dusk">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#032E24"/><stop offset=".6" stop-color="#0B6B52"/><stop offset="1" stop-color="#C9A646"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6F0DD"/><stop offset="1" stop-color="#E4D7B3"/></linearGradient>
+<linearGradient id="au" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3DB86"/><stop offset="1" stop-color="#B8922B"/></linearGradient>
+<pattern id="tile" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#064E3B"/><g fill="none" stroke="#D4AF37" stroke-width="1.2"><rect x="11" y="11" width="18" height="18"/><rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)"/></g></pattern>
+</defs>
+<rect width="640" height="540" fill="url(#wall)"/>
+<g>
+<path d="M30 440V200c0-60 40-100 70-120 30 20 70 60 70 120v240z" fill="url(#sky)"/>
+<path d="M235 440V170c0-70 45-115 85-140 40 25 85 70 85 140v270z" fill="url(#sky)"/>
+<path d="M470 440V200c0-60 40-100 70-120 30 20 70 60 70 120v240z" fill="url(#sky)"/>
+</g>
+<g fill="none" stroke="url(#au)" stroke-width="4"><path d="M30 440V200c0-60 40-100 70-120 30 20 70 60 70 120v240"/><path d="M235 440V170c0-70 45-115 85-140 40 25 85 70 85 140v270"/><path d="M470 440V200c0-60 40-100 70-120 30 20 70 60 70 120v240"/></g>
+<g fill="#F3DB86"><circle cx="320" cy="90" r="14"/><circle cx="326" cy="86" r="12" fill="#0C5E49"/><circle cx="90" cy="150" r="2"/><circle cx="120" cy="190" r="1.6"/><circle cx="530" cy="150" r="2"/><circle cx="560" cy="200" r="1.6"/><circle cx="280" cy="150" r="1.8"/><circle cx="370" cy="170" r="1.6"/></g>
+<!-- minaret silhouette -->
+<g fill="#032E24" fill-opacity=".8"><rect x="350" y="220" width="18" height="220"/><path d="M344 220h30l-15-40z"/><rect x="346" y="270" width="26" height="8"/><path d="M250 440v-90c0-40 35-60 70-60s70 20 70 60v90z"/><path d="M320 290v-22"/><circle cx="320" cy="282" r="4" fill="#D4AF37"/></g>
+<!-- tile band -->
+<rect x="0" y="440" width="640" height="100" fill="url(#tile)"/>
+<rect x="0" y="436" width="640" height="8" fill="url(#au)"/>
+<!-- fountain -->
+<g><ellipse cx="320" cy="500" rx="90" ry="16" fill="#0B6B52" stroke="url(#au)" stroke-width="3"/><path d="M320 500v-34" stroke="#BFE3D3" stroke-width="3"/><path d="M320 468c-14 6-22 20-24 32M320 468c14 6 22 20 24 32" stroke="#BFE3D3" stroke-width="2" fill="none"/></g>
+<g fill="none" stroke="#B8922B" stroke-opacity=".5"><path d="M0 60h640M0 66h640"/></g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 540" role="img" aria-label="Illustration of an open Holy Quran resting on a wooden stand beneath a glowing mihrab arch and lantern">
+<defs>
+<radialGradient id="glow" cx="50%" cy="58%" r="55%"><stop offset="0" stop-color="#F4DC8A" stop-opacity=".55"/><stop offset=".45" stop-color="#D4AF37" stop-opacity=".18"/><stop offset="1" stop-color="#D4AF37" stop-opacity="0"/></radialGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C5E49"/><stop offset="1" stop-color="#03281F"/></linearGradient>
+<linearGradient id="au" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3DB86"/><stop offset=".5" stop-color="#D4AF37"/><stop offset="1" stop-color="#A8862A"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A5A2B"/><stop offset="1" stop-color="#4E2F12"/></linearGradient>
+<linearGradient id="page" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFDF5"/><stop offset="1" stop-color="#EFE6C9"/></linearGradient>
+<pattern id="tile" width="60" height="60" patternUnits="userSpaceOnUse"><g fill="none" stroke="#D4AF37" stroke-opacity=".16" stroke-width="1"><rect x="17" y="17" width="26" height="26"/><rect x="17" y="17" width="26" height="26" transform="rotate(45 30 30)"/></g></pattern>
+</defs>
+<rect width="520" height="540" fill="url(#bg)"/>
+<rect width="520" height="540" fill="url(#tile)"/>
+<!-- mihrab arch -->
+<path d="M80 540V250C80 150 170 78 260 50c90 28 180 100 180 200v290" fill="#032E24" fill-opacity=".55" stroke="url(#au)" stroke-width="3"/>
+<path d="M108 540V258c0-86 74-148 152-174 78 26 152 88 152 174v282" fill="none" stroke="#D4AF37" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="4 6"/>
+<circle cx="260" cy="320" r="250" fill="url(#glow)"/>
+<!-- hanging lantern -->
+<g>
+<path d="M260 0v118" stroke="url(#au)" stroke-width="2"/>
+<path d="M244 118h32l-6 10h-20z" fill="url(#au)"/>
+<path d="M246 128h28l8 26-22 30-22-30z" fill="#F7E3A0" fill-opacity=".9" stroke="url(#au)" stroke-width="2"/>
+<path d="M260 132v48M250 150h20" stroke="#A8862A" stroke-width="1.2"/>
+<circle cx="260" cy="156" r="34" fill="#F4DC8A" fill-opacity=".18"/>
+</g>
+<!-- stars -->
+<g fill="#F3DB86"><circle cx="150" cy="170" r="2"/><circle cx="378" cy="150" r="2.4"/><circle cx="352" cy="230" r="1.6"/><circle cx="170" cy="250" r="1.6"/><circle cx="400" cy="300" r="1.8"/><circle cx="125" cy="330" r="1.8"/></g>
+<g fill="none" stroke="#D4AF37" stroke-width="1.4" stroke-opacity=".8"><rect x="370" y="196" width="14" height="14"/><rect x="370" y="196" width="14" height="14" transform="rotate(45 377 203)"/><rect x="132" y="206" width="10" height="10"/><rect x="132" y="206" width="10" height="10" transform="rotate(45 137 211)"/></g>
+<!-- light rays -->
+<g stroke="#F4DC8A" stroke-opacity=".22" stroke-width="2"><path d="M260 250V205M205 262l-24-36M315 262l24-36M170 290l-40-20M350 290l40-20"/></g>
+<!-- rehal (stand) -->
+<g>
+<path d="M150 470l110-80 110 80" fill="none" stroke="url(#wood)" stroke-width="16" stroke-linecap="round"/>
+<path d="M150 470l110-80 110 80" fill="none" stroke="#C69254" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+<path d="M188 470l72-52 72 52" fill="none" stroke="#5A3616" stroke-width="10" stroke-linecap="round"/>
+<circle cx="260" cy="392" r="9" fill="url(#au)"/>
+</g>
+<!-- open book -->
+<g>
+<path d="M118 372c48-22 96-24 142 4 46-28 94-26 142-4v22c-48-20-96-18-142 8-46-26-94-28-142-8z" fill="#5E1F1F"/>
+<path d="M126 290c46-20 90-20 134 8v86c-44-28-88-28-134-8z" fill="url(#page)" stroke="#D9C68E" stroke-width="1.2"/>
+<path d="M394 290c-46-20-90-20-134 8v86c44-28 88-28 134-8z" fill="url(#page)" stroke="#D9C68E" stroke-width="1.2"/>
+<path d="M136 300c40-16 78-16 114 6v72c-36-22-74-22-114-6z" fill="none" stroke="#D4AF37" stroke-width="1.4"/>
+<path d="M384 300c-40-16-78-16-114 6v72c36-22 74-22 114-6z" fill="none" stroke="#D4AF37" stroke-width="1.4"/>
+<g fill="none" stroke="#2C3B35" stroke-opacity=".55" stroke-width="2.2" stroke-linecap="round">
+<path d="M150 320c12-4 22-2 30-6s18 2 30-2 22 2 30 4"/><path d="M146 334c14-4 24 0 34-4s20 0 30-4 18 4 30 6"/><path d="M146 348c12-6 22-2 32-6s22 2 32-2 18 2 30 6"/><path d="M146 362c14-4 24-2 34-6s20 2 30-2 16 2 30 6"/>
+<path d="M280 318c12-4 22 2 32-2s20-4 30 0 18-2 28 2"/><path d="M280 332c10-2 22-6 32-2s22 0 32-4 16 0 26 4"/><path d="M280 346c12-6 20 0 32-4s20-2 30 0 18-2 28 2"/><path d="M280 360c12-2 22-6 32-2s20 2 30-2 16-2 28 2"/>
+</g>
+<g fill="#D4AF37"><circle cx="196" cy="312" r="3"/><circle cx="326" cy="310" r="3"/></g>
+<path d="M260 298v86" stroke="#B89B5A" stroke-width="1.6"/>
+</g>
+<!-- frame inner border -->
+<rect x="8" y="8" width="504" height="524" rx="0" fill="none" stroke="#D4AF37" stroke-opacity=".0"/>
+</svg>

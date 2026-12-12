@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" role="img" aria-label="Illustration of a one-to-one online Quran lesson on a laptop, with teacher and student video tiles and an open Quran on screen">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B6B52"/><stop offset="1" stop-color="#032E24"/></linearGradient>
+<linearGradient id="au" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3DB86"/><stop offset="1" stop-color="#B8922B"/></linearGradient>
+<linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FAF8F1"/><stop offset="1" stop-color="#E8F3ED"/></linearGradient>
+<pattern id="tile" width="70" height="70" patternUnits="userSpaceOnUse"><g fill="none" stroke="#D4AF37" stroke-opacity=".14"><rect x="20" y="20" width="30" height="30"/><rect x="20" y="20" width="30" height="30" transform="rotate(45 35 35)"/></g></pattern>
+</defs>
+<rect width="640" height="540" fill="url(#bg)"/><rect width="640" height="540" fill="url(#tile)"/>
+<circle cx="320" cy="250" r="230" fill="#D4AF37" fill-opacity=".08"/>
+<!-- laptop -->
+<rect x="110" y="110" width="420" height="270" rx="16" fill="#0F1F1A" stroke="url(#au)" stroke-width="3"/>
+<rect x="126" y="126" width="388" height="238" rx="8" fill="url(#scr)"/>
+<path d="M70 392h500l-30 34H100z" fill="#C9D6CF"/><path d="M70 392h500v6H70z" fill="#E7EEEA"/><rect x="280" y="394" width="80" height="6" rx="3" fill="#9FB2A9"/>
+<!-- top bar on screen -->
+<rect x="126" y="126" width="388" height="26" rx="8" fill="#064E3B"/><circle cx="142" cy="139" r="4" fill="#E26D5A"/><circle cx="156" cy="139" r="4" fill="#E9C46A"/><circle cx="170" cy="139" r="4" fill="#5DBB7A"/>
+<rect x="270" y="133" width="100" height="12" rx="6" fill="#0B6B52"/>
+<!-- shared quran page -->
+<rect x="142" y="164" width="220" height="186" rx="8" fill="#FFFDF5" stroke="#D4AF37" stroke-width="1.5"/>
+<rect x="152" y="174" width="200" height="166" rx="4" fill="none" stroke="#D4AF37" stroke-opacity=".6"/>
+<g fill="none" stroke="#2C3B35" stroke-opacity=".5" stroke-width="2.4" stroke-linecap="round"><path d="M170 200c20-6 40 2 60-2s40-4 60 0 26 2 44 0"/><path d="M170 222c22-4 40 0 62-4s38 0 58-2 26 4 44 2"/><path d="M170 244c20-6 40 2 60-2s40-4 60 0 26 2 44 0"/><path d="M170 266c22-4 40 0 62-4s38 0 58-2 26 4 44 2"/><path d="M170 288c20-6 40 2 60-2s40-4 60 0 26 2 44 0"/><path d="M170 310c22-4 60 0 80-4"/></g>
+<rect x="210" y="236" width="78" height="16" rx="4" fill="#D4AF37" fill-opacity=".28"/>
+<!-- video tiles -->
+<g>
+<rect x="376" y="164" width="124" height="88" rx="8" fill="#064E3B"/>
+<circle cx="438" cy="198" r="16" fill="#E8F3ED"/><path d="M406 252c4-22 18-32 32-32s28 10 32 32z" fill="#E8F3ED"/>
+<path d="M422 194c2-14 30-14 32 0" fill="none" stroke="#D4AF37" stroke-width="5" stroke-linecap="round"/>
+<rect x="382" y="236" width="52" height="12" rx="6" fill="#032E24" fill-opacity=".75"/><text x="408" y="245" font-family="Arial, sans-serif" font-size="8" fill="#F3DB86" text-anchor="middle">Teacher</text>
+</g>
+<g>
+<rect x="376" y="262" width="124" height="88" rx="8" fill="#0B6B52"/>
+<circle cx="438" cy="296" r="14" fill="#FAF8F1"/><path d="M410 350c4-20 16-30 28-30s24 10 28 30z" fill="#FAF8F1"/>
+<rect x="382" y="334" width="52" height="12" rx="6" fill="#032E24" fill-opacity=".75"/><text x="408" y="343" font-family="Arial, sans-serif" font-size="8" fill="#F3DB86" text-anchor="middle">Student</text>
+</g>
+<!-- floating badges -->
+<g><rect x="40" y="60" width="150" height="48" rx="14" fill="#FFFFFF" fill-opacity=".12" stroke="#FFFFFF" stroke-opacity=".3"/><circle cx="64" cy="84" r="12" fill="url(#au)"/><path d="M58 84l4 4 8-8" stroke="#032E24" stroke-width="2.4" fill="none" stroke-linecap="round"/><rect x="84" y="76" width="88" height="7" rx="3.5" fill="#E8F3ED" fill-opacity=".8"/><rect x="84" y="88" width="58" height="6" rx="3" fill="#E8F3ED" fill-opacity=".45"/></g>
+<g><rect x="456" y="430" width="150" height="48" rx="14" fill="#FFFFFF" fill-opacity=".12" stroke="#FFFFFF" stroke-opacity=".3"/><circle cx="480" cy="454" r="12" fill="url(#au)"/><path d="M480 446v8l5 4" stroke="#032E24" stroke-width="2.4" fill="none" stroke-linecap="round"/><rect x="500" y="446" width="88" height="7" rx="3.5" fill="#E8F3ED" fill-opacity=".8"/><rect x="500" y="458" width="58" height="6" rx="3" fill="#E8F3ED" fill-opacity=".45"/></g>
+<g fill="none" stroke="#D4AF37" stroke-width="1.6"><rect x="560" y="80" width="22" height="22"/><rect x="560" y="80" width="22" height="22" transform="rotate(45 571 91)"/><rect x="64" y="440" width="16" height="16"/><rect x="64" y="440" width="16" height="16" transform="rotate(45 72 448)"/></g>
+</svg>
