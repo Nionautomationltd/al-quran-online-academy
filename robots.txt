@@ -1,0 +1,6 @@
+# robots.txt — Al Quran Online Academy
+# Replace https://www.your-domain.com with your real domain before launch.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.your-domain.com/sitemap.xml
